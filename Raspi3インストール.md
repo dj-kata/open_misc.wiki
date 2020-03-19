@@ -19,6 +19,4 @@ network={
 ```  
 書き込んだら再起動する。
 # sshd有効化
-```$ sudo apt-get update```  
-```$ sudo apt-get upgrade```  
--> ハングしてしまったのでaptをkillし、```dpkg --configure -a```  
+設定ボタン→Interfaces→SSHを有効にする
