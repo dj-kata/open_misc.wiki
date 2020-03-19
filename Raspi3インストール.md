@@ -20,4 +20,5 @@ network={
 書き込んだら再起動する。
 # sshd有効化
 ```$ sudo apt-get update```  
-```$ sudo apt-get upgrade```
+```$ sudo apt-get upgrade```  
+-> ハングしてしまったのでaptをkillし、```dpkg --configure -a```  
