@@ -20,3 +20,17 @@ network={
 書き込んだら再起動する。
 # sshd有効化
 設定ボタン→Interfaces→SSHを有効にする
+
+# jupyter notebookインストール
+pip3 install jupyter
+2.7が必要だったので、2.7も入れた。
+```
+pip install "ipykernel<5"
+pip install "pygments<2.6"
+pip install ipykernel
+python2 -m ipykernel install --user
+```
+下記にように、補完機能をインストール。
+pip3 install jupyter-contrib-nbextensions
+jupyter contrib nbextension install --user
+jupyter nbextensions_configurator enable --user
