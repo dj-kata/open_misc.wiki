@@ -30,9 +30,15 @@ pip install "pygments<2.6"
 pip install ipykernel
 python2 -m ipykernel install --user
 ```
-下記にように、補完機能をインストール。
+## 補完機能のインストール
 ```
 pip3 install jupyter-contrib-nbextensions
 jupyter contrib nbextension install --user
 jupyter nbextensions_configurator enable --user
+->アプリ側からnbextensionsでhintoうんたらを選択
+```
+## ipywidgetsインストール
+```
+pip3 install ipywidgets
+jupyter nbextension enable --py widgetsnbextension
 ```
