@@ -39,6 +39,6 @@ jupyter nbextensions_configurator enable --user
 ```
 ## ipywidgetsインストール
 ```
-pip3 install ipywidgets
+pip install ipywidgets
 jupyter nbextension enable --py widgetsnbextension
 ```
