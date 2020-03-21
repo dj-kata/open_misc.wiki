@@ -35,7 +35,7 @@ python2 -m ipykernel install --user
 pip3 install jupyter-contrib-nbextensions
 jupyter contrib nbextension install --user
 jupyter nbextensions_configurator enable --user
-->アプリ側からnbextensionsでhintoうんたらを選択
+->アプリ側からnbextensionsでhinterlandを選択
 ```
 ## ipywidgetsインストール
 ```
