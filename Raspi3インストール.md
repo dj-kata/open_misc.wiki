@@ -31,6 +31,8 @@ pip install ipykernel
 python2 -m ipykernel install --user
 ```
 下記にように、補完機能をインストール。
+```
 pip3 install jupyter-contrib-nbextensions
 jupyter contrib nbextension install --user
 jupyter nbextensions_configurator enable --user
+```
